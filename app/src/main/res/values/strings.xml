@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">My Application</string>
+    
+    <string-array name="status_array">
+        <item>Chưa hoàn thành</item>
+        <item>Hoàn thành</item>
+    </string-array>
+</resources>
